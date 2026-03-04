@@ -1,0 +1,121 @@
+RORSCHACHŮV PROTOKOL - UKÁZKOVÝ PACIENT
+
+ID pacienta: Priklad_001
+Datum: 2024-03-15
+Věk: 32
+Pohlaví: Muž
+
+========================================
+
+TABULE I
+
+Odpověď 1: Motýl
+Dotazování: Celá ta věc... křídla rozprostřená na obou stranách, tělo uprostřed, tykadla tady nahoře
+
+Odpověď 2: Mohli by to být dva lidé, jako by se ohýbali, čelem k sobě
+Dotazování: Tyto části tady po stranách, vypadají jako lidé předkloněni dopředu, jejich hlavy jsou tady, záda prohnutá
+
+========================================
+
+TABULE II
+
+Odpověď 1: Dva medvědi nebo psi si hrají dohromady
+Dotazování: Tyto části tady, červená a černá dohromady, vypadají jako zvířata dotýkající se nosů nebo tlapek, jako by si hrály
+
+Odpověď 2: Krev
+Dotazování: Tato červená část uprostřed, je to ta barva, vypadá to jako krev
+
+Odpověď 3: Raketa startující
+Dotazování: Celá ta věc, tato červená část jsou plameny vycházející dole, černá část je raketa jedoucí nahoru
+
+========================================
+
+TABULE III
+
+Odpověď 1: Dva lidé zvedající něco
+Dotazování: Tyto postavy po stranách, vypadají jako lidé, předkloněni, a sahají pro něco uprostřed, možná zvedají hrnec nebo něco
+
+Odpověď 2: Motýl nebo motýlek
+Dotazování: Tato červená věc uprostřed, tvarovaná jako motýl nebo motýlek
+
+========================================
+
+TABULE IV
+
+Odpověď 1: Obr nebo monstrum
+Dotazování: Celá ta věc, jako bych se na to díval zdola, velké nohy dole zespodu, tělo jdoucí nahoru, hlava nahoře, vypadá to masivní a tmavé
+
+Odpověď 2: Kmen stromu s odříznutým vrchem
+Dotazování: Tato střední část tady, vypadá jako kůra stromu, texturovaná, a je tmavší dole
+
+========================================
+
+TABULE V
+
+Odpověď 1: Netopýr
+Dotazování: Celá ta věc, křídla ven do stran, malá hlava uprostřed, mohl by létat
+
+Odpověď 2: Dvě nohy v punčochách
+Dotazování: Jen tyto části trčící nahoře, vypadají jako nohy na podpatcích, jako někdo nosící punčochy
+
+========================================
+
+TABULE VI
+
+Odpověď 1: Zvířecí kůže, jako kočičí nebo medvědí kůže
+Dotazování: Celá ta věc, jako když je rozložená naplocho, horní část by mohly být vousy nebo srst, a má tu texturu jako kožešina
+
+Odpověď 2: Totem
+Dotazování: Střední linie jdoucí přímo nahoru, vypadá jako vyřezávaný totem, naskládané postavy
+
+========================================
+
+TABULE VII
+
+Odpověď 1: Dvě ženy čelem k sobě
+Dotazování: Tyto horní části, vypadají jako ženské hlavy a vlasy, jako by se na sebe dívaly
+
+Odpověď 2: Ostrovy na mapě
+Dotazování: Celá ta věc, vypadá to, jako bys se díval dolů na ostrovy, bílý prostor je voda mezi nimi
+
+========================================
+
+TABULE VIII
+
+Odpověď 1: Dvě zvířata šplhající po stranách, možná medvědi nebo hlodavci
+Dotazování: Tyto růžové/oranžové části po stranách, vypadají jako zvířata šplhající nahoru, mají čtyři nohy, mohli by to být medvědi nebo možná hlodavci
+
+Odpověď 2: Hrudní koš
+Dotazování: Střední část tady, struktura vypadá jako žebra, kosti s prostory mezi nimi
+
+Odpověď 3: Celá ta věc vypadá jako jeden z těch anatomických nákresů s různě zbarvenými orgány
+Dotazování: Všechny ty různé barvy, jako vidíš v anatomických knihách, různé části těla v různých barvách
+
+========================================
+
+TABULE IX
+
+Odpověď 1: Exploze
+Dotazování: Oranžová a zelená, vypadá to jako oheň a kouř, jako něco vybuchlo
+
+Odpověď 2: Dvě čarodějnice
+Dotazování: Tyto oranžové části po stranách, vypadají jako čarodějnice v profilu, špičaté klobouky, obličeje
+
+========================================
+
+TABULE X
+
+Odpověď 1: Zahrada nebo podmořská scéna s mnoha tvory
+Dotazování: Celá ta věc, všechny tyto různě zbarvené části vypadají jako různá zvířata nebo mořští tvorové, krabi tady, možná medúzy, pavouci, všechno v různých barvách
+
+Odpověď 2: Dva krabi
+Dotazování: Tyto modré části po stranách, jsou tvarované jako krabi
+
+Odpověď 3: Dva obličeje křičící
+Dotazování: Tyto zelené části nahoře, vypadají jako obličeje, ústa otevřená jako by křičely
+
+========================================
+
+KONEC PROTOKOLU
+
+Celkový počet odpovědí: 21
